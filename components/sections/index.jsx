@@ -4,6 +4,7 @@ import Faq from './Faq';
 import Features from './Features';
 import Hero from './Hero';
 import Steps from './Steps';
+import Integrations from './Integrations';
 
 // Matches each section type in Sanity to the component that draws it.
 // To add a section: write its schema in /sanity/sections, write its component here,
@@ -15,6 +16,7 @@ const components = {
   comparison: Comparison,
   faq: Faq,
   ctaBand: CtaBand,
+  integrations: Integrations,
 };
 
 export default function Sections({ sections }) {
