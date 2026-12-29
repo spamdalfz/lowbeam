@@ -7,6 +7,7 @@ import { features } from './sections/features';
 import { comparison } from './sections/comparison';
 import { faq } from './sections/faq';
 import { ctaBand } from './sections/ctaBand';
+import { integrations } from './sections/integrations';
 
 export const schemaTypes = [
   // Documents
@@ -19,6 +20,7 @@ export const schemaTypes = [
   comparison,
   faq,
   ctaBand,
+  integrations,
   // Smaller parts
   cta,
 ];
