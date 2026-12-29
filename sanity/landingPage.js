@@ -46,6 +46,7 @@ export const landingPage = defineType({
         defineArrayMember({ type: 'comparison' }),
         defineArrayMember({ type: 'faq' }),
         defineArrayMember({ type: 'integrations' }),
+        defineArrayMember({ type: 'pricing' }),
         defineArrayMember({ type: 'ctaBand' }),
       ],
       validation: (rule) =>
