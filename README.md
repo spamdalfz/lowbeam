@@ -2,6 +2,8 @@
 
 A marketing site for a made-up product, built to show how I'd run a B2B website: marketing can publish without waiting on a developer, every trial and demo click is tracked, and changes are tested instead of guessed at.
 
+**[See it live](https://lowbeam-zeta.vercel.app/)**
+
 Built with Next.js, Sanity and Tailwind CSS. Lowbeam isn't real, and the forms don't save anything.
 
 ![The Lowbeam home page](app/opengraph-image.png)
@@ -80,4 +82,6 @@ It prints the difference between the versions and how likely it is to be luck.
 - Sending form leads to HubSpot
 - Tests on sections other than the headline
 
-I built this with Claude as a coding assistant.
+## How it was built
+
+I built this with Claude as a coding assistant. Claude wrote the base of the site and the Pricing component. I built the Integrations section, set up Sanity and Vercel, and shipped the changes through pull requests.
