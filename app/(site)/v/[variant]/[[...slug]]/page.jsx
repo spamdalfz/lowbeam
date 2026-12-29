@@ -28,7 +28,22 @@ export async function generateMetadata({ params }) {
     description: page.seo.description,
     // Both test versions share one address, so search engines see one page.
     alternates: { canonical: url },
-    openGraph: { title: page.seo.title, description: page.seo.description, url, type: 'website' },
+    openGraph: {
+      title: page.seo.title,
+      description: page.seo.description,
+      url,
+      type: 'website',
+      // Shown when someone shares the link. It has to be listed here, because setting
+      // openGraph on a page replaces the image Next.js would otherwise add by itself.
+      images: [
+        {
+          url: '/opengraph-image.png',
+          width: 1200,
+          height: 630,
+          alt: 'Lowbeam: a timeline of one night where 2 of 14 alerts light up.',
+        },
+      ],
+    },
   };
 }
 
