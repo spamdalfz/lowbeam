@@ -8,7 +8,7 @@ import { comparison } from './sections/comparison';
 import { faq } from './sections/faq';
 import { ctaBand } from './sections/ctaBand';
 import { integrations } from './sections/integrations';
-
+import { pricing } from './sections/pricing';
 export const schemaTypes = [
   // Documents
   landingPage,
@@ -21,6 +21,7 @@ export const schemaTypes = [
   faq,
   ctaBand,
   integrations,
+  pricing,
   // Smaller parts
   cta,
 ];
