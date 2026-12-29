@@ -1,0 +1,13 @@
+node_modules
+.next
+.sanity
+dist
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.vercel
+schema.json
+AGENTS.md
+CLAUDE.md
